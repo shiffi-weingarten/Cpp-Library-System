@@ -1,0 +1,36 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35828.75 d17.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "Project Library", "Project Library\Project Library.vcxproj", "{73E54613-CB3F-4CAD-A221-4C3F029BAC1A}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Solution Items", "Solution Items", "{8EC462FD-D22E-90A8-E5CE-7E832BA40C5D}"
+	ProjectSection(SolutionItems) = preProject
+		Project Library\Book.h = Project Library\Book.h
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x64 = Debug|x64
+		Debug|x86 = Debug|x86
+		Release|x64 = Release|x64
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{73E54613-CB3F-4CAD-A221-4C3F029BAC1A}.Debug|x64.ActiveCfg = Debug|x64
+		{73E54613-CB3F-4CAD-A221-4C3F029BAC1A}.Debug|x64.Build.0 = Debug|x64
+		{73E54613-CB3F-4CAD-A221-4C3F029BAC1A}.Debug|x86.ActiveCfg = Debug|Win32
+		{73E54613-CB3F-4CAD-A221-4C3F029BAC1A}.Debug|x86.Build.0 = Debug|Win32
+		{73E54613-CB3F-4CAD-A221-4C3F029BAC1A}.Release|x64.ActiveCfg = Release|x64
+		{73E54613-CB3F-4CAD-A221-4C3F029BAC1A}.Release|x64.Build.0 = Release|x64
+		{73E54613-CB3F-4CAD-A221-4C3F029BAC1A}.Release|x86.ActiveCfg = Release|Win32
+		{73E54613-CB3F-4CAD-A221-4C3F029BAC1A}.Release|x86.Build.0 = Release|Win32
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {CBCADF7C-3494-41F9-9E46-D62F2D2863C6}
+	EndGlobalSection
+EndGlobal
